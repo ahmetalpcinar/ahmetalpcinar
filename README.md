@@ -1,31 +1,81 @@
-# Ahmet Alp Çınar
+<picture><img src="assets/banner.png" alt="Ahmet Alp Çınar, Full Stack Developer" width="100%"></picture>
 
-Junior Full-Stack Developer · İstanbul, Türkiye
+## Hakkımda
 
-İstinye Üniversitesi Bilgisayar Teknolojisi bölümünden 2024'te mezun oldum, Anadolu Üniversitesi Bilgisayar Programcılığı eğitimime devam ediyorum. Web uygulamaları geliştiriyorum; ağırlıklı olarak Next.js, React ve Node.js ile çalışıyorum. aKare Bilişim'de web geliştirici stajyeri olarak ASP.NET MVC ve MySQL ile çalıştım. Ahcetech'te e-ticaret stajı, Vatan Bilgisayar'da satış danışmanlığı deneyimim var. Perakende ve e-ticaret alanındaki junior pozisyonlarla ilgileniyorum.
+<table>
+<tr>
+<td valign="top">
 
-## Teknolojiler
+```js
+const ahmet = {
+  role: "Full Stack Developer",
+  location: "Istanbul, Türkiye",
 
-**Diller:** JavaScript, TypeScript, Python, HTML, CSS; temel düzeyde C# ve C++
+  education: "Istinye University, 2024",
+  degree: "Computer Technology",
 
-**Frontend:** React, Next.js (App Router), Tailwind CSS, Framer Motion, Radix UI
+  internships: [
+    "aKare Bilişim: ASP.NET MVC",
+    "Ahcetech: E-Commerce"
+  ],
 
-**Backend ve veritabanı:** Node.js, ASP.NET MVC, Supabase, MongoDB (Mongoose), MySQL, SQLite
+  tech: {
+    frontend: ["React", "Next.js"],
+    backend: ["Node.js", "ASP.NET MVC"],
+    database: ["MySQL", "MongoDB"]
+  }
+};
+```
 
-**Araçlar:** Git, ESLint, Prettier, VS Code, Visual Studio, PyCharm
+<picture><img src="assets/quote.png" alt="Sadelik, güvenilirliğin ön koşuludur. Edsger W. Dijkstra" width="100%"></picture>
 
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Tailwind_CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</td>
+<td width="355" valign="top">
 
-## Projeler
+<picture><img src="assets/about.png" alt="Gün batımında bilgisayar başında çalışan kulaklıklı biri" width="355"></picture>
 
-| Proje | Açıklama | Teknolojiler |
-| --- | --- | --- |
-| [bag-stock-management-web](https://github.com/ahmetalpcinar/bag-stock-management-web) | Ürün ve stok takibi için web uygulaması, REST API ve yönetici paneli | Node.js, Express, JavaScript |
-| [bag-stock-management-desktop](https://github.com/ahmetalpcinar/bag-stock-management-desktop) | Ürün, stok ve personel yönetimi için masaüstü uygulaması | C#, Windows Forms, SQL Server |
-| [discord-js-bot-template](https://github.com/ahmetalpcinar/discord-js-bot-template) | Komut ve olayları klasörlerden yükleyen Discord bot şablonu | JavaScript, Node.js, discord.js 14 |
-| [aspnet-mvc-template-demo](https://github.com/ahmetalpcinar/aspnet-mvc-template-demo) | HTML şablonunun ASP.NET MVC projesine uyarlanması | C#, ASP.NET MVC, Bootstrap |
+</td>
+</tr>
+</table>
 
 ## İletişim
 
-- E-posta: [cinarahmetalp@gmail.com](mailto:cinarahmetalp@gmail.com)
-- LinkedIn: [linkedin.com/in/ahmetalpcinar](https://www.linkedin.com/in/ahmetalpcinar)
+<p align="center">
+<a href="https://www.linkedin.com/in/ahmetalpcinar"><img src="assets/contact-linkedin.svg" alt="LinkedIn" height="32"></a>
+<a href="mailto:cinarahmetalp@gmail.com"><img src="assets/contact-gmail.svg" alt="Gmail" height="32"></a>
+</p>
+
+## Teknolojiler
+
+<p>
+<picture><img src="assets/tech-1.png" alt="Diller: JavaScript, TypeScript, Python, HTML, CSS, C#, C++" width="442"></picture>
+<picture><img src="assets/tech-2.png" alt="Frontend: React, Next.js, Tailwind CSS, Bootstrap, Framer Motion, Radix UI" width="354"></picture>
+<picture><img src="assets/tech-3.png" alt="Backend ve veritabanı: Node.js, Express, .NET, discord.js, Supabase, MongoDB, MySQL, SQLite, ASP.NET MVC, Windows Forms, SQL Server, Mongoose, Multer" width="442"></picture>
+<picture><img src="assets/tech-4.png" alt="Araçlar: Git, GitHub, VS Code, Visual Studio, PyCharm, npm, ESLint, Prettier, Canva" width="354"></picture>
+</p>
+
+## Sertifikalar
+
+<p>
+<a href="https://www.btkakademi.gov.tr/portal/c/288c02d0-2b96-41fd-a168-2a3319d9f431"><img src="assets/certificate-1.png" alt="Anthropic Claude sertifikası, BTK Akademi, 16 Ekim 2026" width="402"></a>
+<a href="https://www.btkakademi.gov.tr/portal/c/ax1hDADz4X"><img src="assets/certificate-2.png" alt="Sıfırdan İleri Seviye Python sertifikası, BTK Akademi, 28 Aralık 2024" width="402"></a>
+</p>
+
+## İstatistikler
+
+<p>
+<picture><img src="assets/stats-1.png" alt="Aylara göre katkı grafiği" width="100%"></picture>
+<picture><img src="assets/stats-2.png" alt="Repolara göre diller" width="402"></picture>
+<picture><img src="assets/stats-3.png" alt="Commit saatleri" width="402"></picture>
+<picture><img src="assets/stats-4.png" alt="GitHub sayıları" width="402"></picture>
+<picture><img src="assets/stats-5.png" alt="Commitlere göre diller" width="402"></picture>
+</p>
+
+## Projeler
+
+<p>
+<a href="https://github.com/ahmetalpcinar/bag-stock-management-web"><img src="assets/project-1.png" alt="Stok takibi, web uygulaması" width="402"></a>
+<a href="https://github.com/ahmetalpcinar/bag-stock-management-desktop"><img src="assets/project-2.png" alt="Stok takibi, Windows uygulaması" width="402"></a>
+<a href="https://github.com/ahmetalpcinar/discord-js-bot-template"><img src="assets/project-3.png" alt="Discord bot şablonu" width="402"></a>
+<a href="https://github.com/ahmetalpcinar/aspnet-mvc-template-demo"><img src="assets/project-4.png" alt="Kahve mağazası, ASP.NET MVC uyarlaması" width="402"></a>
+</p>
